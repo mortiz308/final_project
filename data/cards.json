@@ -1,0 +1,38 @@
+[
+    {
+        "image": "../assets/leia.jpg",
+        "name": "leia"
+    },
+    {
+        "image": "../assets/vader.jpg",
+        "name": "vader"
+    },
+    {
+        "image": "../assets/yoda.jpg",
+        "name": "yoda"
+    },
+     {
+        "image": "../assets/boba.jpg",
+        "name": "boba"
+    },
+    {
+        "image": "../assets/c3po.jpg",
+        "name": "c3po"
+    },
+    {
+        "image": "../assets/chewy.jpg",
+        "name": "chewy"
+    },
+     {
+        "image": "../assets/emperor.jpg",
+        "name": "emperor"
+    },
+    {
+        "image": "../assets/luke.jpg",
+        "name": "vader"
+    },
+    {
+        "image": "../assets/r2d2.jpg",
+        "name": "r2d2"
+    }
+]
